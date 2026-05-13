@@ -1,8 +1,9 @@
 ## PrivX Password Rotation Templates
 
 SSH-based password rotation script templates for use with **SSH PrivX** via:
-
 `Administration → Deployment → Deploy Password Rotation`
+
+Tested with **SSH PrivX v43**.
 
 ## Prerequisites
 
@@ -23,10 +24,10 @@ SSH key configuration steps.
 
 ## Supported Products
 
-| Vendor | Product | Folder |
-|---|---|---|
-| Fortinet | FortiGate | [`fortinet/fortigate/`](./fortinet/fortigate/) |
-| Fortinet | FortiManager | [`fortinet/fortimanager/`](./fortinet/fortimanager/) |
+| Vendor | Product | Versions | Folder |
+|---|---|---|---|
+| Fortinet | FortiGate | 7.4, 7.6 | [`fortinet/fortigate/`](./fortinet/fortigate/) |
+| Fortinet | FortiManager | 7.4, 7.6 | [`fortinet/fortimanager/`](./fortinet/fortimanager/) |
 
 Additional vendors will be added as sibling folders under their own vendor
 group (for example, `cisco/`, `juniper/`).
@@ -84,7 +85,6 @@ by `@list_separator` (`"\n"`).
 @list_item_prefix=""
 @list_separator="\n"
 @stdin=$user_password_list
-
 <enter config mode>
 $user_password_list
 <exit config mode>
